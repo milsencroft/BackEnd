@@ -1,0 +1,4 @@
+# The API authenticates callers itself (Google session or public allowlist), so the platform JWT check must stay off.
+# With it on, signed-out visitors get 401 on every public call and no images, videos or products load.
+[functions.api]
+verify_jwt = false
