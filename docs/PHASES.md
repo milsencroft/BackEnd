@@ -18,7 +18,7 @@ Apply the migration to a throwaway database and run the test before doing anythi
 
 ## Phase 2 — Catalogue
 - Backend: region, product, variant, media and pricing APIs; inventory with reservations
-  and movement history; seed Kerala and Japan, Mazha Fresh (MC-KER-001), Seiran Fresh
+  and movement history; seed Keralam and Japan, Mazha Fresh (MC-KER-001), Seiran Fresh
   (MC-JAP-001), and the four future concepts as `concept` (not purchasable).
 - Frontend: Collections, Shop listing and filters, product pages; admin region and product screens.
 
