@@ -1,6 +1,6 @@
 # Milsen & Croft — Backend (CLAUDE.md)
 
-Premium niche fragrance house based in Kerala, India. This repo holds the database,
+Premium niche fragrance house based in Keralam, India. This repo holds the database,
 business logic and privileged server-side APIs. The frontend repo only renders UI.
 
 ## Stack
