@@ -23,6 +23,8 @@ export const ADMIN_FUNCTIONS = new Set([
   "admin_inventory_list", "admin_set_stock", "admin_adjust_stock",
   "admin_launch_list", "admin_get_setting", "admin_product_names", "admin_tier_numbers",
   "admin_offer_choices", "admin_list_offers", "admin_save_offer", "admin_set_offer_active",
+  "admin_save_region", "admin_save_product", "admin_update_variant", "admin_set_region_status", "admin_set_product_status",
+  "admin_create_launch", "admin_set_launch_price", "admin_set_launch_variants", "admin_set_tier", "admin_outbox_cancel", "admin_outbox_retry",
 ]);
 
 export type FnKind = "public" | "user" | "admin" | null;
